@@ -2,9 +2,9 @@
 
 _Claude updates this file on every `/save` in Sune's sessions. Only Sune's sessions write it, so it never clashes with the other person's._
 
-- **Last session:** 2026-11-11, log: `docs/log/2026-11-11-sune-multiplayer-menu.md`
-- **Working on:** title screen and online two-player mode (Supabase), see decision 006
-- **Claimed shared files:** none (changed `export_presets.cfg` for the phone keyboard; pushed straight away)
-- **Half-done or known broken:** nothing broken; the board view still needs switching to "Board" (click Save)
-- **Next step:** try multiplayer with Maik over the playable link once he has done SETUP.md part B
+- **Last session:** 2026-11-15, log: `docs/log/2026-11-15-sune-new-game-concept.md`
+- **Working on:** rough concept for the new pest-control game (docs/CONCEPT.md)
+- **Claimed shared files:** none (changed `project.godot` game name; pushed straight away)
+- **Half-done or known broken:** iPhone keyboard bug #2 (parked); the square game is still in until the prototype starts
+- **Next step:** Maik reads docs/CONCEPT.md and reacts; then build the first prototype with simple shapes
 - **Experiment running:** none

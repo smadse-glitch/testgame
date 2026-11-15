@@ -1,5 +1,5 @@
-# Title screen: the first thing you see. Single player starts the game as it
-# was; Multiplayer opens the host/join menu. In the web version, a link with
+# Title screen: the first thing you see. "Start job" starts the pest-control
+# prototype. (Multiplayer is hidden for now; it belonged to the old square game.) In the web version, a link with
 # ?join=CODE skips straight to that game's lobby.
 extends Control
 
@@ -7,6 +7,8 @@ extends Control
 func _ready() -> void:
 	%SinglePlayerButton.pressed.connect(_on_single_player)
 	%MultiplayerButton.pressed.connect(_on_multiplayer)
+	# Multiplayer belonged to the old square game; hidden until the new game has it.
+	%MultiplayerButton.visible = false
 
 	var code := Net.code_from_page_address()
 	if code != "":
@@ -17,7 +19,7 @@ func _ready() -> void:
 
 
 func _on_single_player() -> void:
-	get_tree().change_scene_to_file("res://scenes/main.tscn")
+	get_tree().change_scene_to_file("res://scenes/game.tscn")
 
 
 func _on_multiplayer() -> void:
